@@ -4,6 +4,7 @@ import HelpCenterIcon from '@mui/icons-material/HelpCenter';
 import ForumIcon from '@mui/icons-material/Forum';
 import GitHubIcon from '@mui/icons-material/GitHub';
 import FoundationIcon from '@mui/icons-material/Foundation';
+import MenuBookIcon from '@mui/icons-material/MenuBook';
 import { betaSiteRoot } from '../constants';
 
 export const navigationHome: NavigationLinkItem = {
@@ -25,6 +26,13 @@ export const navigationAbout: NavigationLinkItem = {
   icon: <FoundationIcon />,
   title: 'About Walletbeat',
   href: `${betaSiteRoot}/about`,
+};
+
+export const navigationGuides: NavigationLinkItem = {
+  id: 'guides',
+  icon: <MenuBookIcon />,
+  title: 'Guides',
+  href: `${betaSiteRoot}/guides`,
 };
 
 export const navigationRepository: NavigationLinkItem = {
